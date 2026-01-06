@@ -16,7 +16,7 @@
 
 set -e
 
-: ${LLVM_REPOSITORY:=https://github.com/llvm/llvm-project.git}
+: ${LLVM_REPOSITORY:=https://github.com/TekisasuEngine/llvm-mingw.git}
 : ${LLVM_VERSION:=llvmorg-21.1.8}
 ASSERTS=OFF
 unset HOST
